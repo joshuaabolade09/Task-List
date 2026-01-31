@@ -1,0 +1,110 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #f4f4f4;
+}
+
+.app {
+  max-width: 600px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form input {
+  flex: 1;
+  padding: 8px;
+}
+
+.form button {
+  padding: 8px 12px;
+  background-color: blue;
+  opacity: 80%;
+  color: white;
+  font-size: 12px;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+.task.done span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.task-title {
+  flex: 1;
+}
+
+.task-hours {
+  width: 50px;
+  text-align: center;
+}
+
+.task-done {
+  margin-right: 10px;
+}
+
+button {
+  background: #ff4d4d;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff1a1a;
+}
+.stats {
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+  justify-content: space-around; /* spreads them evenly */
+  padding: 10px;
+  font-weight: bold;
+  background-color: #f0f0f0;
+  border-radius: 6px;
+  margin-top: 20px;
+}
+
+.stat-item {
+  flex: 1;              /* optional, makes them equal width */
+  text-align: center;   /* centers the text in each item */
+}
